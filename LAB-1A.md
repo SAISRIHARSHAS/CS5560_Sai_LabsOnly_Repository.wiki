@@ -22,3 +22,10 @@ Library Import: Imported the StanfordCoreNlp libraries to project and also impor
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/scala%20project/3.PNG)
 
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/scala%20project/4.PNG)
+
+2) Create a Pycharm Project
+Created a Pycharm Project: Created a python project using PyCharm.
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Python%20Project/py1.PNG)
+
+Added libraries to python interpreter: Added required librares: NLTK, Numpy, NLTK_data and imported them into project.
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Python%20Project/py2.PNG)
