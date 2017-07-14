@@ -1,5 +1,5 @@
 Sai Sriharsha Sudulaguntla
-Class id:25
+Class id: 25
 mail: ss42f@mail.umkc.edu
 
 This Lab objective is to create a Scala project using Scala and SBT and add library to SBT and also we have to create a project in Pycharm and add library to python interpreter and create Github and Zenhub Tool accounts. And to create 3 iterations, at least 5 tasks, show analytics graph.
