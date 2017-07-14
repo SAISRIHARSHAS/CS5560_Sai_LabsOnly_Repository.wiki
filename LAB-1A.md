@@ -29,3 +29,16 @@ Created a Pycharm Project: Created a python project using PyCharm.
 
 Added libraries to python interpreter: Added required librares: NLTK, Numpy, NLTK_data and imported them into project.
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Python%20Project/py2.PNG)
+
+3)Create a Github Account
+Cloned the repositories to local machine.
+![]https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Github/New%20Repository.PNG)
+
+4)Create a ZenHub Account
+
+Created ZenHub Tool Account and created 5 tasks.
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Github/Issues..PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Github/Issues1.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Github/Board2.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Github/Report.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Github/Git.PNG)
