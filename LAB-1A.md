@@ -32,9 +32,8 @@ Added libraries to python interpreter and imported them into project.
 
 3)Create a Github Account
 Cloned the repositories to local machine.
-KDM REPORSITORY IS FOR Problem Sets ONly.
+KDM REPORSITORY IS FOR Problem Sets Only. Other  REPOSITORY FOR Labs, which is the current repository.
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Github/New%20Repository.PNG)
-![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%201A/Documentation/Github/Git.PNG)
 
 4)Create a ZenHub Account
 
