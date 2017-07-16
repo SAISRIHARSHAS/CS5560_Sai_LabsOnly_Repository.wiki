@@ -35,8 +35,8 @@ Answer: The below are the top TF-IDF words for the give input.
 * Bear
 * Dog
 * John
-b.Find out the top TF-IDF words for the lemmatized input
 
+b.Find out the top TF-IDF words for the lemmatized input
 Answer: The below are the top TF-IDF words for the lemmatized input.
 
 * fat
@@ -54,8 +54,8 @@ Answer: The below are the top TF-IDF words for the lemmatized input.
 * bear
 * dog
 * John
-c.Find out the top TF-IDF words for the n-gram based input.
 
+c.Find out the top TF-IDF words for the n-gram based input.
 Answer: The below are the topTF-IDF words for n-gram based input.
 
 * chase
@@ -78,6 +78,7 @@ Answer: The below are the topTF-IDF words for n-gram based input.
 * start
 * rocky
 * John
+
 Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 Map-Reduce Diagram for the TF-IDF 
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%203/Documentation/w2vin.PNG)
@@ -119,13 +120,17 @@ Finding W2V synonyms for Top TF-IDF words with N-grams:
 
 Compare the results from (a) , (b) and (c): By comparing the outputs from W2V without NLP, with lemmatization and N-gram we can observe that the words are filtered after using the top TF-IDF words as input and after implementing these the ouputs for the questions are much more accurate than previous i.e without TF-IDF or N-gram.
 
+
 3.Take home Question
 
-Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questions and answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
+Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 
+
+Question Answering system should be able to enrich the questions and answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.
 
 Question Answering with enrinched questions and answers using TF-IDF, W2V:
 
 Using TF-IDF, W2V and N-gram to enrich the questions and answers:
+
 Processed the documents for term frequency and inverse document frequency and filtered the top TF-IDF words and enriched both question and answers. The filtered top TF-IDF words are given for W2V and N-gram to get synonyms for the top TF-IDF words. When the question is asked the answers are processed from the set of the top TF-IDF words after processing and answers are outputted.
 
 The following are the code snippets for TF-IDF, W2V and N-gram:
