@@ -19,16 +19,16 @@ a.Extract Triplets using OpenIE The following is the output of triplets extracte
 https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/openieop.PNG
 
 b.Extract Semantic Meaning using ConceptNet The following is the spark program and related output after running ConceptIE.
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/concept1.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/concept2.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/Conceptop1.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/Conceptop2.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/concept1.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/concept2.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/Conceptop1.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/Conceptop2.PNG)
 
 c.Extract Synonyms using WordNet The following is the spark program and corresponding synonyms output using WordNet.
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/wordnet1.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/wordnet2.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/wordnetop1.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/wordnetop2.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/wordnet1.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/wordnet2.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/wordnetop1.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/wordnetop2.PNG)
 
 d.Group the Data into LDA in below given pipeline and compare results
 
@@ -38,19 +38,19 @@ iii.Data=>NLP=>StopWord=>LDA
 iv.Data=>NLP=>StopWord=>TFIDF=>LDA
 i.Data=>LDA Output after applying data for LDA.
 
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldaop1.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldaop1.PNG)
 
 ii.Data=> NLP =>LDA Output after processing the data with NLP and giving data to LDA.
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldanlp.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldaop2.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldanlp.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldaop2.PNG)
 
 iii.Data=>NLP=>StopWord=>LDA Output after processing the data with NLP, StopWord and giving data to LDA.
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldastw.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldaop3.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldastw.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldaop3.PNG)
 
 iv.Data=>NLP=>StopWord=>TFIDF=>LDA Output after processing the data with NLP, StopWord, TFIDF and giving data to LDA.
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldatfidf.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldaop4.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldatfidf.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/ldaop4.PNG)
 
 Report your insights on each of the task.
 
@@ -64,7 +64,7 @@ In the fourth task we have used LDA to group data based on four tasks first is t
 
 2. Take home Question
 
-Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial 3. 
+Create a simple question answering system as an extension of the dataset and tasks done in (1).Continuation from Tutorial3 
 
 a.Use OpenIE for triplet extraction 
 b.Use ConceptNet to enhance the semantic meaning of entities 
@@ -72,10 +72,15 @@ c.Use WordNet and LDA to enhance the answers and reformulate or group questions
 Question Answering system should be able to enrich the questions and answers based OpenIE, WordNet and LDA approaches. Use the diagram to guide you.
 Question Answering with OpenIE, ConceptNet, WordNet, LDA
 
-The question answering system has been extended using OpenIE, ConceptNet, WordNet, LDA. Using these features the question answering system has been much more accurate than before. As we used OpenIE it brings the relation among the different sets of tuples in the document so it is easy to retrieve answers and also the system used ConceptNet to retrieve their semantic meaning which will help while processing "What" type questions. Also, used wordnet which will help in finding synonyms which helped while processing answers. Also, used LDA which will bring up related terms from different documents. Using all these enriched the questions and answers thereby the systems gives much more accurate data.
+The question answering system has been extended using OpenIE, ConceptNet, WordNet, LDA. 
+Using these features the question answering system has been much more accurate than before. As we used OpenIE it brings the relation among the different sets of tuples in the document so it is easy to retrieve answers and also the system used ConceptNet to retrieve their semantic meaning which will help while processing "What" type questions. Also, used wordnet which will help in finding synonyms which helped while processing answers. Also, used LDA which will bring up related terms from different documents. Using all these enriched the questions and answers thereby the systems gives much more accurate data.
 
 
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/1q.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/1q.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/1q.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/2q.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/3q.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/4q.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/5q.PNG)
+
 
 
