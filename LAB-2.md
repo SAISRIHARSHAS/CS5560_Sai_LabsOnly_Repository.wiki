@@ -46,3 +46,18 @@ Processing dataset using spark’s transformation and actions to call the coreNL
 https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/corenlp.PNG
 
 CoreNLP output using spark transformations and actions
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/pnercor.PNG
+
+Question answering using atleast two spark transformations and actions
+
+Used spark transformations Map, filter, flatmap to map the words to their letters and filter to filter out the entities and flatmap to map items into a single entity. Used spark actions collect count, take to count the number of entities and take particular elements from the processed dataset.
+
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act1.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act2.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act3.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act4.PNG
+
+Question 1
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1q.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1q.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1q.PNG
