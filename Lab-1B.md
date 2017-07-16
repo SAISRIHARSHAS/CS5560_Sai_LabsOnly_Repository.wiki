@@ -7,68 +7,65 @@ IDE's used:
 
 Intellij
 PyCharm
-Screenshots and Explanation:
 
+EXPLANATION:
 1) Generating NLP tasks for the following sentences manually.
-
-a) The dog saw John in the park
+The dog saw John in the park
 
 Part-Of-Speech (POS) tagger
 
-
-saw-VBD
-dog-NN
-The-DT
-John-NNP
-park-NN
-in-In
-the-DT
+* saw-VBD
+* dog-NN
+* The-DT
+* John-NNP
+* park-NN
+* in-In
+* the-DT
 Named entity recognizer (NER)
 
-The-The
-dog-ANIMAL
-saw-saw
-John-PERSON
-in-in
-the-the
-park-PLACE
-Co-reference resolution system
+* The-The
+* dog-ANIMAL
+* saw-saw
+* John-PERSON
+* in-in
+* the-the
+* park-PLACE
 
+Co-reference resolution system
 As it is a single sentence Co-reference resolution cannot be generated.
-b)The little bear saw the fine fat trout in the rocky brook.
+
+b) The little bear saw the fine fat trout in the rocky brook.
 
 Part-Of-Speech (POS) tagger
+* saw-VBD
+* bear-NN
+* The-DT
+* little-JJ
+* trout-NNS
+* the-DT
+* fat-JJ
+* fine-JJ
+* brook-NN
+* in-IN
+* the-DT
+* rocky-JJ
+* ./. (punct)
 
-saw-VBD
-bear-NN
-The-DT
-little-JJ
-trout-NNS
-the-DT
-fat-JJ
-fine-JJ
-brook-NN
-in-IN
-the-DT
-rocky-JJ
-./. (punct)
 Named entity recognizer (NER)
-
-The-The
-little-little
-bear-ANIMAL
-saw-saw
-the-the
-fine-fine
-fat-fat
-trout-trout
-in-in
-the-the
-rocky-rocky
-brook-brook
--13--13
+* The-The
+* little-little
+* bear-ANIMAL
+* saw-saw
+* the-the
+* fine-fine
+* fat-fat
+* trout-trout
+* in-in
+* the-the
+* rocky-rocky
+* brook-brook
+* -13--13
 Co-reference resolution system
-
 As it is a single sentence Co-reference resolution cannot be generated.
 
 2) Create a NLP project for the following tasks using CoreNLP
