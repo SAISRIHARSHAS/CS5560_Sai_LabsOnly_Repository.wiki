@@ -8,6 +8,6 @@ LAB - 2: https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/wiki/LA
 
 LAB - 3: https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/wiki/LAB-3
 
-LAB -4: 
+LAB -4: https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/wiki/LAB-4
 
-LAB -5: 
+LAB -5: https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/wiki/LAB-5
