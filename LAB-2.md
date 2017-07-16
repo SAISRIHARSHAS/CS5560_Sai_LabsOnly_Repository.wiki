@@ -40,3 +40,9 @@ https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%
 Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
 
 Reading dataset using Spark methods:
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/saprkcall.PNG
+
+Processing dataset using spark’s transformation and actions to call the coreNLP function
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/corenlp.PNG
+
+CoreNLP output using spark transformations and actions
