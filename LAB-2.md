@@ -31,3 +31,12 @@ a) Write a function F in Java using CoreNLP to extract Lemmatized Words
 https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/javalemmfunc.PNG
 
 b) Call the function F from a SparkTransformationfunction
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/Capture.PNG
+
+Output after running the lemmatize function and using spark tranformations: The following screen shot is the output that grouped each word by the starting letter of its lemmatized word.
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/cogrp.PNG
+
+3) Take Home Question:
+Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
+
+Reading dataset using Spark methods:
