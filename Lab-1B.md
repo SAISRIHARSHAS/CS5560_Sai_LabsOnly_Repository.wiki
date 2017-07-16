@@ -70,6 +70,7 @@ brook-brook
 Co-reference resolution system
 
 As it is a single sentence Co-reference resolution cannot be generated.
+
 2) Create a NLP project for the following tasks using CoreNLP
 
 Input: I have taken an dataset file from entertainment and given as input.
