@@ -81,10 +81,5 @@ Using the feature vector the given dataset is classified into different classes 
 Thereby the system will predict much more accurate answers than before. Using these approaches when a new question is asked that is not being trained the system can be able to predict approximate answers. 
 The following are some questions and answers that has been enriched using machine learning approaches.
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/1q.PNG)
-![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/2q.PNG)
-![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/3q.PNG)
-![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/4q.PNG)
-![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/5q.PNG)
-
-
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%205/Documentation/l51.PNG)
 
