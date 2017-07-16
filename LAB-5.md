@@ -61,7 +61,7 @@ Report on the results on the different Feature Vectors used in classification on
 
 Report on the results and comparative evaluation on the following Classification algorithms using different feature vectors (FV1, FV2, FV3)
 1. Random Forest
-![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%205/Documentation/idacomp.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%205/Documentation/rf1.PNG)
 
 2. Naïve Bayes
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%205/Documentation/nb.PNG)
@@ -73,13 +73,18 @@ Report your insights on each of the task.
 Question Answering system should be able to enrich the questions and answers based Machine Learning approaches (classification of questions and answers).
 
 The Question/Answering system has been extended using Machine learning approaches by clustering and classification. First, the given dataset has been preprocessed using NLP, OpenIE, ConceptNet, WordNet, LDA, TFIDF and that processed dataset is given to the machine learning approaches to enrich the dataset much more to generate much more accurate answers. 
+
 Using random forests algorithm we have given the input dataset from BBC and also yahoo question answering dataset it trains the algorithm and gives the accuracy and feature vector. 
+
 Using the feature vector the given dataset is classified into different classes and is used while asking the question to categorize the questions and giving answers based on the category.
- Thereby the system will predict much more accurate answers than before. Using these approaches when a new question is asked that is not being trained the system can be able to predict approximate answers. 
+
+Thereby the system will predict much more accurate answers than before. Using these approaches when a new question is asked that is not being trained the system can be able to predict approximate answers. 
 The following are some questions and answers that has been enriched using machine learning approaches.
-
-
-
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/1q.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/2q.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/3q.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/4q.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%204/Documentation/5q.PNG)
 
 
 
