@@ -10,54 +10,64 @@ Input:
 Task 1: Map vs FlatMap
 
 * Map
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1a.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1a.PNG)
 * Flat Map
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1aa.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1aa.PNG)
 
 2. * Map
 
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/2a.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/2aa.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/2a.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/2aa.PNG)
 
 Task 2: Map Reduce
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/3a.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/3a.PNG
 
 Task 3: Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/3b.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/3b.PNG)
 
 2) Write a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).
 
 a) Write a function F in Java using CoreNLP to extract Lemmatized Words
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/javalemmfunc.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/javalemmfunc.PNG)
 
 b) Call the function F from a SparkTransformationfunction
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/Capture.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/Capture.PNG)
 
 Output after running the lemmatize function and using spark tranformations: The following screen shot is the output that grouped each word by the starting letter of its lemmatized word.
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/cogrp.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/cogrp.PNG)
 
 3) Take Home Question:
 Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
 
 Reading dataset using Spark methods:
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/saprkcall.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/saprkcall.PNG)
 
 Processing dataset using spark’s transformation and actions to call the coreNLP function
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/corenlp.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/corenlp.PNG)
 
 CoreNLP output using spark transformations and actions
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/pnercor.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/pnercor.PNG)
 
 Question answering using atleast two spark transformations and actions
 
 Used spark transformations Map, filter, flatmap to map the words to their letters and filter to filter out the entities and flatmap to map items into a single entity. Used spark actions collect count, take to count the number of entities and take particular elements from the processed dataset.
 
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act1.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act2.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act3.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act4.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act1.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act2.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act3.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/act4.PNG)
 
 Question 1
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1q.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1q.PNG
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1q.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/1q.PNG)
+Question 2
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/2q.PNG)
+Question 3
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/3q.PNG)
+Question 4
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/4q.PNG)
+Question 5
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/5q.PNG)
+
+Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.
+
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%202/Documentation/procdia.PNG)
