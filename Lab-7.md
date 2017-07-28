@@ -46,3 +46,6 @@ https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%
 3. Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results:
 https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl1.PNG
 https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl1.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl1.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl1.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl1.PNG
