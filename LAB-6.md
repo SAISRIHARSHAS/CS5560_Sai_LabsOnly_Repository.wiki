@@ -14,9 +14,9 @@ Add additional details to the object properties which don’t have domain or ran
 
 Under the Ethnicity Class, create at least 3 subclasses and 2 object properties: Under Ethnicity added five subclasses: Asian, African, Russian, Korean, American and two object properties: hasEthnicity, hasCountry.
 
-![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/ethni.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/ethni.PNG)
 
-![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/ethnicity.PNG
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/ethnicity.PNG)
 
 Add 5 individuals to the Ontology: Added a total of five individual by class.
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/5indivi.PNG)
