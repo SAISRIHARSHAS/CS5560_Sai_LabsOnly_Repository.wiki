@@ -45,5 +45,7 @@ iii.Formulate 5 valid and informative queries and execute them. Report the resul
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/ownsparql3.PNG)
 
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/yagsparql2.PNG)
+
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/yagsparql1.PNG)
+
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/yagsparql3.PNG)
