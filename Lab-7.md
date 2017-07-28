@@ -16,3 +16,33 @@ https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%
 
 https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/tripletsPNG.PNG
 
+Design at least 5 questions and execute the DL queries with your new knowledge graph:
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl1.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl2.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl3.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl4.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl5.PNG
+
+Take Home Question:
+
+i.Design your own ontology (classes, hierarchy, object and data properties) based on two datasets from the following datasets
+a.Your own data
+b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/
+c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled). 
+
+With Own Dataset
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/owndataset.PNG
+
+With Yahoo Dataset
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/yahhoset.PNG
+
+
+ii. Automatically create a set of individuals and triplets from your dataset based on classes and properties in your ontology: created a set of individuals and triplets from your dataset based on classes
+
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/triplets
+
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/final.PNG
+
+3. Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results:
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl1.PNG
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/dl1.PNG
