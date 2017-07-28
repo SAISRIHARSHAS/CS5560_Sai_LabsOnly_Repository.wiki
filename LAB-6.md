@@ -27,7 +27,7 @@ Perform SPARQL queries based on your new object properties: Performed three SPAR
 ![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/sparql3.PNG)
 
 Final Ontology: The below is the complete ontology for family.
-https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/final.PNG)
+![](https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%206/Documentation/final.PNG)
 
 Take home Question:
 
