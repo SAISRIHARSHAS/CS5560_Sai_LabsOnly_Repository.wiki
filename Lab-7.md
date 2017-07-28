@@ -3,3 +3,16 @@ In Class Question:
 Create a class hierarchy (classes) for a given domain (e.g., Food, Family) containing at least 5 classes: Created a class hierarchy with atleast 5 classes
 
 https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/equivalentclasses.PNG
+
+Create properties by specifying domains (subjects) and ranges (objects) (at least 5 properties): Created properties with specific domains and ranges
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/addobjectp.PNG
+
+Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances): Paragraph with sentences from created ontologies
+Talks held on Gibraltar's future.Two days of talks on the future of Gibraltar begin at Jack Straw's country residence later on Wednesday.Officials at the two-day summit at the foreign secretary's official Kent house, Chevening, will plan a new forum on the Rock's future. In October, Mr Straw and his Spanish counterpart Miguel Moratinos agreed to establish a body that would give Gibraltarians a voice in their future. Most Gibraltarians said in a referendum they wanted to remain British. Gibraltar's Chief Minister Peter Caruana will represent the British citizens living on the Rock, while Britain's Europe Director Dominick Chilcott will represent the UK. Madrid is being represented by Spain's director general for Europe, Jose Maria Pons. 
+
+Generate a knowledge graph including new Individuals and new Triplets by the execution of the knowledge graph generation program: Generated knowledge graph with new individuals and new triplets.
+
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/final.PNG
+
+https://github.com/SAISRIHARSHAS/CS5560_Sai_LabsOnly_Repository/blob/master/Lab%20-%207/Documentation/tripletsPNG.PNG
+
